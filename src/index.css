@@ -1,0 +1,125 @@
+*{
+  box-sizing: border-box;
+}
+body{
+  background-color: hsl(0, 0%, 80%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+.d{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.display{
+  background-color: hsl(0, 0%, 40%);
+  width: 100%;
+  height: 50px;
+  color: white;
+  padding: 5px 10px;
+  font-size: 2em;
+  text-align: right;
+  overflow: auto;
+  border-radius: 15px;
+  border: none;
+  
+}
+
+.answer{
+  background-color: hsl(0, 0%, 40%);
+  width: 100%;
+  height: 50px;
+  color: white;
+  padding: 5px 10px;
+  font-size: 2em;
+  text-align: right;
+  overflow: auto;
+  border-radius: 15px;
+  border: none;
+}
+.container{
+  background-color: black;
+  width: 410px;
+  height: 500px;
+  border-radius: 15px;
+  padding: 20px 20px;
+  margin: auto;
+}
+.btns{
+  margin-top: 10px;
+  margin-left: 0;
+  background-color: hsl(0, 0%, 40%);
+  width: 100%;
+  height: 335px;
+  color: white;
+  padding: 5px 10px;
+  font-size: 2em;
+  border-radius: 15px;
+  border: none;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+  justify-content: center;
+  align-items: center;
+}
+button{
+  border-radius: 50%;
+  border: none;
+  width: 60px;
+  height: 60px;
+  margin-left: 12px;
+  
+}
+.num{
+  background-color: hsl(0, 0%, 10%);
+  color: white;
+  font-size: 1.5em;
+  font-weight: bold;
+  transition: 0.2s ease;
+}
+.num:hover{
+  background-color: hsl(0, 0%, 20%);
+}
+.num:active{
+  background-color: hsl(0, 0%, 30%);
+}
+
+.op{
+  background-color: hsl(36, 100%, 50%);
+  color: white;
+  font-size: 1.5em;
+  font-weight: bold;
+  transition: 0.2s ease;
+}
+.op:hover{
+  background-color: hsl(36, 100%, 40%);
+}
+.op:active{
+  background-color: hsl(36, 100%, 60%);
+}
+
+.n{
+  visibility: hidden;
+}
+.del, .ac{
+  background-color: hsl(0, 0%, 20%);
+  color: white;
+  font-size: 0.8em;
+}
+
+.del:hover, .ac:hover{
+  background-color: hsl(0, 0%, 30%);
+  color: white;
+  font-size: 0.8em;
+  transition: 0.2s ease;
+}
+.del:active, .ac:active{
+  background-color: hsl(0, 0%, 40%);
+  color: white;
+  font-size: 0.8em;
+  transition: 0.2s ease;
+}
